@@ -1,0 +1,4 @@
+# distro	installer	target	architecture
+debian	flatpak	com.dropbox.Client	x86_64
+debian	script	install-i3-tray.sh	x86_64
+arch	flatpak	com.dropbox.Client	x86_64
