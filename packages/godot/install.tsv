@@ -1,0 +1,20 @@
+# distro	installer	target
+debian	apt	ca-certificates
+debian	apt	curl
+debian	apt	jq
+debian	apt	unzip
+debian	apt	libasound2t64
+debian	apt	libfontconfig1
+debian	apt	libgl1
+debian	apt	libpulse0
+debian	apt	libvulkan1
+debian	apt	libwayland-client0
+debian	apt	libwayland-cursor0
+debian	apt	libwayland-egl1
+debian	apt	libxcursor1
+debian	apt	libxi6
+debian	apt	libxinerama1
+debian	apt	libxkbcommon0
+debian	apt	libxrandr2
+debian	script	install.sh	x86_64,aarch64
+arch	pacman	godot
