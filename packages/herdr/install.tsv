@@ -1,0 +1,8 @@
+# distro	installer	target
+debian	apt	curl
+debian	apt	jq
+debian	apt	ca-certificates
+debian	script	install.sh	x86_64,aarch64
+arch	pacman	curl
+arch	pacman	jq
+arch	script	install.sh	x86_64,aarch64
