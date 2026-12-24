@@ -1,0 +1,33 @@
+onboarding = false
+
+[keys]
+prefix = "ctrl+b"
+reload_config = "prefix+r"
+resize_mode = "prefix+shift+r"
+
+switch_tab = "alt+1..9"
+focus_pane_left = "alt+h"
+focus_pane_down = "alt+j"
+focus_pane_up = "alt+k"
+focus_pane_right = "alt+l"
+zoom = "alt+z"
+
+# Use workspaces like tmux sessions.
+next_workspace = "ctrl+alt+j"
+previous_workspace = "ctrl+alt+k"
+
+[ui]
+mouse_capture = true
+copy_on_select = true
+prompt_new_tab_name = false
+tab_bar_position = "bottom"
+pane_outer_borders = false
+pane_gaps = false
+status_indicators = "symbols"
+
+[ui.sound]
+enabled = false
+
+[advanced]
+# Herdr measures scrollback in bytes. Allow 32 MiB per pane.
+scrollback_limit_bytes = 33554432
