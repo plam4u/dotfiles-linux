@@ -92,3 +92,12 @@ session_picker_view = "dense"
 
 [tui.model_availability_nux]
 "gpt-6.1-sol" = 4
+
+[features]
+hooks = true
+
+[hooks.state]
+
+[hooks.state."/home/plam/.codex/hooks.json:session_start:0:0"]
+trusted_hash = "sha256:cef59b0485b2ac323247d20002b3253b9e1660559466710a897df88900269557"
+enabled = true
