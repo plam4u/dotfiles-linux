@@ -1,0 +1,10 @@
+[Unit]
+Description=Receive Tailscale files in the XDG downloads directory
+
+[Service]
+ExecStart=:/bin/bash -ec 'dir=$(xdg-user-dir DOWNLOAD); mkdir -p -- "$dir"; exec tailscale file get --loop --conflict=rename "$dir"'
+Restart=always
+RestartSec=10s
+
+[Install]
+WantedBy=default.target

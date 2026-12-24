@@ -1,0 +1,12 @@
+# distro	installer	target
+debian	apt	ca-certificates
+debian	apt	curl
+debian	apt	dbus-user-session
+debian	apt	xdg-user-dirs
+debian	apt	jq
+debian	script	install.sh
+arch	pacman	dbus
+arch	pacman	xdg-user-dirs
+arch	pacman	jq
+arch	pacman	tailscale
+arch	script	install.sh
